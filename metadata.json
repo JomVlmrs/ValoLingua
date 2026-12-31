@@ -1,0 +1,6 @@
+{
+  "name": "ValoLingua",
+  "description": "Zero-lag on-device live translator HUD for Valorant Mobile with instant language auto-detection to English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

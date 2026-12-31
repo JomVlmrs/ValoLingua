@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">ValoLingua</string>
+    <string name="hud_notification_channel_name">Live Translator HUD</string>
+    <string name="hud_notification_channel_desc">Keeps the zero-lag Valorant Mobile translation overlay active during gameplay.</string>
+    <string name="hud_notification_title">ValoLingua HUD Active</string>
+    <string name="hud_notification_text">Auto-detecting teammate language to English</string>
+    <string name="hud_stop_action">Stop HUD</string>
+    <string name="hud_ghost_toggle">Ghost Tap</string>
+    <string name="hero_banner_desc">ValoLingua tactical acoustic wave banner</string>
+    <string name="tab_control">Control</string>
+    <string name="tab_live_feed">Live Feed</string>
+    <string name="tab_packs">Languages</string>
+    <string name="tab_tuning">FPS &amp; HUD</string>
+    <string name="start_hud">LAUNCH OVERLAY HUD</string>
+    <string name="stop_hud">STOP OVERLAY HUD</string>
+</resources>
